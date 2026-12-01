@@ -1,17 +1,18 @@
 ---
-title: YOUR NAME
+title: muneera garada
 ---
 
-# Hi, I'm YOUR NAME 👋
+
+# Hi, I'm muneera 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · munnera
 
----
+---muneera.garada@bahcesehir.edu.tr
 
 ## 🧱 CMP2003 Labs
 
@@ -50,6 +51,5 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab
-
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+## 💡 My favorite lab 04
+I liked Lab 4 (Array List) the most. Deleting elements was hard, but I learned how to add and remove elements from an array
